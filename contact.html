@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontaktua - risij.uk Bloga</title>
+    <meta name="description" content="Jarri gurekin harremanetan zure galderak, iradokizunak edo kontsultak egiteko. Pozik lagunduko dizugu.">
+    <meta name="keywords" content="kontaktua, harremana, emaila, formularioa, risij.uk">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="site-title">
+            <a href="index.html">risij.uk Bloga</a>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Hasiera</a></li>
+                <li><a href="offers.html">Eskaintzak</a></li>
+                <li><a href="news.html">Albisteak</a></li>
+                <li><a href="about.html">Guri buruz</a></li>
+                <li><a href="contact.html" class="active">Kontaktua</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main>
+            <article class="page-content card">
+                <h1>Jarri Gurekin Harremanetan</h1>
+                <p>Galderarik, iradokizunik edo lankidetza proposamenik baduzu, ez izan zalantzarik eta idatzi iezaguzu. Zure mezua ahalik eta azkarren erantzungo dugu.</p>
+                
+                <form class="contact-form" action="#" method="post">
+                    <div>
+                        <label for="name">Izena</label>
+                        <input type="text" id="name" name="user_name" required>
+                    </div>
+                    <div>
+                        <label for="email">Posta elektronikoa</label>
+                        <input type="email" id="email" name="user_email" required>
+                    </div>
+                    <div>
+                        <label for="subject">Gaia</label>
+                        <input type="text" id="subject" name="subject">
+                    </div>
+                    <div>
+                        <label for="message">Mezua</label>
+                        <textarea id="message" name="user_message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Mezua Bidali</button>
+                </form>
+
+                <p style="margin-top: 2rem;"><strong>Oharra:</strong> Formulario hau erakustaldi bat da eta ez du mezurik bidaltzen.</p>
+            </article>
+        </main>
+
+        <aside class="sidebar">
+            <div class="sidebar-widget">
+                <h3 class="sidebar-widget-title">Harremanetarako Informazioa</h3>
+                <p><strong>Posta elektronikoa:</strong><br> <a href="mailto:info@risij.uk">info@risij.uk</a></p>
+                <p><strong>Webgune Nagusia:</strong><br> <a href="https://risij.uk/">risij.uk</a></p>
+            </div>
+            <div class="sidebar-widget">
+                <h3 class="sidebar-widget-title">Guri buruz</h3>
+                <p>Begiratu supermerkatuen eskaintzarik onenak, astero eguneratuta, <a href="https://risij.uk/">risij.uk</a> webgunean. Aurreztu denbora eta dirua gurekin!</p>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="site-footer">
+        <p>&copy; 2024 risij.uk – Eskubide guztiak erreserbatuta</p>
+         <ul class="footer-links">
+            <li><a href="about.html">Guri buruz</a></li>
+            <li><a href="contact.html">Kontaktua</a></li>
+            <li><a href="https://risij.uk/">Webgune Nagusia</a></li>
+        </ul>
+    </footer>
+
+</body>
+</html>
